@@ -6,3 +6,6 @@ To use the OneTooX REST Push archiving solution a customer must implement a REST
 ## Data Formats
 
 The OneTooX REST Push client can deliver data in two formats, JSON and XML. Which format is used, depends on a setting the OneTooX administration that is configured by the otx support team on behalf of the customer. It can easily be changed if requested. Your service must support the format that is configured in the otx administration. The format is declared in the HTTP header Content-Type with either the value application/json or application/xml.
+
+## Models and API details
+See [OpenAPI specification](https://github.com/OneTooX/RestArchive/wiki/Service%20API.html)

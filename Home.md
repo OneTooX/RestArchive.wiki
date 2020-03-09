@@ -88,10 +88,109 @@ The Swagger UI has a simple interface for testing the API. Because the interface
 ## Postman and Insomnia
 Both Postman and Insomnia have features for testing REST APIs. They both offer a number of convenient features for creating and storing web requests and viewing responses. Below are examples of input that are applicable to the test service.
 
-### Test Setup Examples
+## Test Setup
 | Setting | Property | Value |
 | --- | --- | --- |
 | Address | Source project default <br/> Executable default | http://localhost:5500/api/v1.0/Archive/ <br/> http://localhost:5000/api/v1.0/Archive/ |
 | Method | | POST |
 | Basic authentication | username <br/> password | test <br/> test |
 | Header | Content-Type | application/json <br/> application/xml |
+
+## Example Data
+### JSON
+
+    {
+    "JobId": 7300445,
+    "ParentJobId": 0,
+    "CreateTime": "2020-02-07T16:32:13.1285827+01:00",
+    "CustomerId": "0147",
+    "Division": "N-Byggeafdeling",
+    "UserId": "FIFTYTWO\\HGJ",
+    "MainDocument": {
+        "ContentType": "application/pdf",
+        "DocumentData": "JVBERi0xLjEKJcKlwrHDqwoKMSAwIG9iagogIDw8IC9UeXBlIC9DYXRhbG9nCiAgICAgL1BhZ2VzIDIgMCBSCiAgPj4KZW5kb2JqCgoyIDAgb2JqCiAgPDwgL1R5cGUgL1BhZ2VzCiAgICAgL0tpZHMgWzMgMCBSXQogICAgIC9Db3VudCAxCiAgICAgL01lZGlhQm94IFswIDAgNTk1IDg0Ml0KICA+PgplbmRvYmoKCjMgMCBvYmoKICA8PCAgL1R5cGUgL1BhZ2UKICAgICAgL1BhcmVudCAyIDAgUgogICAgICAvUmVzb3VyY2VzCiAgICAgICA8PCAvRm9udAogICAgICAgICAgIDw8IC9GMQogICAgICAgICAgICAgICA8PCAvVHlwZSAvRm9udAogICAgICAgICAgICAgICAgICAvU3VidHlwZSAvVHlwZTEKICAgICAgICAgICAgICAgICAgL0Jhc2VGb250IC9UaW1lcy1Sb21hbgogICAgICAgICAgICAgICA+PgogICAgICAgICAgID4+CiAgICAgICA+PgogICAgICAvQ29udGVudHMgNCAwIFIKICA+PgplbmRvYmoKCjQgMCBvYmoKICA8PCAvTGVuZ3RoIDcxID4+CnN0cmVhbQogIEJUCiAgICAvRjEgMTggVGYKICAgIDEwMCA3MDAgVGQKICAgIChURVNUIC0gU0tBTCBJS0tFIFNFTkRFUykgVGoKICBFVAplbmRzdHJlYW0KZW5kb2JqCgp4cmVmCjAgNQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMTggMDAwMDAgbiAKMDAwMDAwMDA3NyAwMDAwMCBuIAowMDAwMDAwMTc4IDAwMDAwIG4gCjAwMDAwMDA0NTcgMDAwMDAgbiAKdHJhaWxlcgogIDw8ICAvUm9vdCAxIDAgUgogICAgICAvU2l6ZSA1CiAgPj4Kc3RhcnR4cmVmCjU4MQolJUVPRgo=",
+        "Title": "Nyhedsbrev"
+    },
+    "Addendums": null,
+    "FixedAddendumName": null,
+    "ArchiveCaseId": "",
+    "ArchiveCategory": "Category X1",
+    "ArchiveDescription": "",
+    "Status": 0,
+    "Channel": 8,
+    "ChannelResolution": 0,
+    "ClientAddress": "fb80::6db4:5f9f:2a51:a65a%24",
+    "ClientInfo": "Print client: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.2; WOW64; Trident/7.0; .NET4.0C; .NET4.0E; .NET CLR 2.0.50727; .NET CLR 3.0.30729; .NET CLR 3.5.30729)",
+    "ClientVersion": "4.1.0.5000",
+    "IsColorPrint": true,
+    "Receiver": "1234560000",
+    "ReceiverType": 1,
+    "AttentionInfo": {
+        "PNummer": null,
+        "Email": null,
+        "PersonNavn": null,
+        "EnhedsNavn": null,
+        "PrimaerKlasse": null,
+        "SekundaerKlasse": null
+    },
+    "CustomerText": null,
+    "DigitalDestinationCountry": "DK",
+    "DigitalPostReceipt": null,
+    "DocumentType": "ArkivRestPush",
+    "DigitalPostResponse": null,
+    "DigitalPostResponseSubject": null,
+    "MaterialId": null,
+    "Title": "Nyhedsbrev",
+    "IsArchived": true,
+    "IsDuplex": false,
+    "MailPriority": 1,
+    "TotalNumberOfPages": 3,
+    "TotalNumberOfSheets": 3,
+    "TotalSize": 159933,
+    "OutputSystem": "MF",
+    "PostalDestinationCountry": "DK",
+    "SendingSystem": "Print"
+    }
+
+### XML
+
+    <?xml version="1.0"?>
+    <ArchiveMessage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+        <JobId>7300445</JobId>
+        <ParentJobId>0</ParentJobId>
+        <CreateTime>2020-02-07T16:32:13.1285827+01:00</CreateTime>
+        <CustomerId>0147</CustomerId>
+        <Division>N-Byggeafdeling</Division>
+        <UserId>FIFTYTWO\HGJ</UserId>
+        <MainDocument>
+            <ContentType>application/pdf</ContentType>
+            <Title>Nyhedsbrev</Title>
+            <DocumentData>JVBERi0xLjEKJcKlwrHDqwoKMSAwIG9iagogIDw8IC9UeXBlIC9DYXRhbG9nCiAgICAgL1BhZ2VzIDIgMCBSCiAgPj4KZW5kb2JqCgoyIDAgb2JqCiAgPDwgL1R5cGUgL1BhZ2VzCiAgICAgL0tpZHMgWzMgMCBSXQogICAgIC9Db3VudCAxCiAgICAgL01lZGlhQm94IFswIDAgNTk1IDg0Ml0KICA+PgplbmRvYmoKCjMgMCBvYmoKICA8PCAgL1R5cGUgL1BhZ2UKICAgICAgL1BhcmVudCAyIDAgUgogICAgICAvUmVzb3VyY2VzCiAgICAgICA8PCAvRm9udAogICAgICAgICAgIDw8IC9GMQogICAgICAgICAgICAgICA8PCAvVHlwZSAvRm9udAogICAgICAgICAgICAgICAgICAvU3VidHlwZSAvVHlwZTEKICAgICAgICAgICAgICAgICAgL0Jhc2VGb250IC9UaW1lcy1Sb21hbgogICAgICAgICAgICAgICA+PgogICAgICAgICAgID4+CiAgICAgICA+PgogICAgICAvQ29udGVudHMgNCAwIFIKICA+PgplbmRvYmoKCjQgMCBvYmoKICA8PCAvTGVuZ3RoIDcxID4+CnN0cmVhbQogIEJUCiAgICAvRjEgMTggVGYKICAgIDEwMCA3MDAgVGQKICAgIChURVNUIC0gU0tBTCBJS0tFIFNFTkRFUykgVGoKICBFVAplbmRzdHJlYW0KZW5kb2JqCgp4cmVmCjAgNQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMTggMDAwMDAgbiAKMDAwMDAwMDA3NyAwMDAwMCBuIAowMDAwMDAwMTc4IDAwMDAwIG4gCjAwMDAwMDA0NTcgMDAwMDAgbiAKdHJhaWxlcgogIDw8ICAvUm9vdCAxIDAgUgogICAgICAvU2l6ZSA1CiAgPj4Kc3RhcnR4cmVmCjU4MQolJUVPRgo=</DocumentData>
+        </MainDocument>
+        <ArchiveCaseId />
+        <ArchiveCategory>Category X1</ArchiveCategory>
+        <ArchiveDescription />
+        <Status>Waiting</Status>
+        <Channel>Archive</Channel>
+        <ChannelResolution>Accepted</ChannelResolution>
+        <ClientAddress>fb80::6db4:5f9f:2a51:a65a%24</ClientAddress>
+        <ClientInfo>Print client: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.2; WOW64; Trident/7.0; .NET4.0C; .NET4.0E; .NET CLR 2.0.50727; .NET CLR 3.0.30729; .NET CLR 3.5.30729)</ClientInfo>
+        <ClientVersion>4.1.0.5000</ClientVersion>
+        <IsColorPrint>true</IsColorPrint>
+        <Receiver>1234560000</Receiver>
+        <ReceiverType>Person</ReceiverType>
+        <AttentionInfo />
+        <DigitalDestinationCountry>DK</DigitalDestinationCountry>
+        <DocumentType>ArkivRestPush</DocumentType>
+        <Title>Nyhedsbrev</Title>
+        <IsArchived>true</IsArchived>
+        <IsDuplex>false</IsDuplex>
+        <MailPriority>A</MailPriority>
+        <TotalNumberOfPages>3</TotalNumberOfPages>
+        <TotalNumberOfSheets>3</TotalNumberOfSheets>
+        <TotalSize>159933</TotalSize>
+        <OutputSystem>MF</OutputSystem>
+        <PostalDestinationCountry>DK</PostalDestinationCountry>
+        <SendingSystem>Print</SendingSystem>
+    </SendingSystem>

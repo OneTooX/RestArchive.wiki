@@ -46,7 +46,7 @@ To demonstrate error responses the test service makes some (non-real world) vali
 
 The test service implements HTTP Basic Authentication with a default username/password of test/test. The list of users is defined in UserService.cs.
 
-The model representing the ArchiveMessage is included as a separate nuget package that is available at [nuget.org](https://www.nuget.org/packages/OneTooX.RestPush.Model/). The source  code can be found at ???.
+The model representing the ArchiveMessage is included as a separate nuget package that is available at [nuget.org](https://www.nuget.org/packages/OneTooX.RestPush.Model/). The source  code can be found at https://github.com/OneTooX/RestArchiveModels.
 
 The test service supports both JSON and XML serialization.
 
@@ -59,7 +59,7 @@ Get the test service code by cloning the [source project](https://github.com/One
 ![Run service with Kestrel](https://github.com/OneTooX/RestArchive/wiki/images/Run-service-with-Kestrel.png)
 
 ## Run Excutable
-The test service can be downloaded as an executable that only requires installation of .NET Core. The executable is available for Windows x64, Linux x64 and macOS 10.14 Mojave from this address: ???.
+The test service can be downloaded as an executable that only requires installation of .NET Core. The executable is available for Windows x64, Linux x64 and macOS 10.14 Mojave in the [release section](https://github.com/OneTooX/RestArchive/releases).
 
 Start the test service by invoking the executable. By default the service runs on the address http://localhost:5000. This can be changed by using this command:
 
